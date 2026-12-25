@@ -1,0 +1,25 @@
+{
+  "name": "glimps",
+  "version": "1.2.1",
+  "description": "Work on your Exact Online purchase invoices in Glimps: see what is open and why, read invoices and spend, and book or approve where your administrator allows it.",
+  "author": {
+    "name": "Glimps",
+    "email": "support@useglimps.com",
+    "url": "https://useglimps.com"
+  },
+  "homepage": "https://useglimps.com/en/agentic/mcp",
+  "license": "LicenseRef-Glimps",
+  "keywords": [
+    "accounts payable",
+    "invoices",
+    "exact online",
+    "bookkeeping",
+    "approvals"
+  ],
+  "displayName": "Glimps",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://docs.useglimps.com/ai/mcp",
+  "supportUrl": "https://docs.useglimps.com",
+  "privacyPolicyUrl": "https://useglimps.com/en/privacy",
+  "termsOfServiceUrl": "https://useglimps.com/en/terms"
+}

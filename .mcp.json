@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "glimps": {
+      "type": "http",
+      "url": "https://useglimps.com/mcp"
+    }
+  }
+}
