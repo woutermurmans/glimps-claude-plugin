@@ -1,5 +1,3 @@
-![Glimps: your purchase invoices, in the chat](.github/images/banner.png)
-
 # Glimps for Claude
 
 Work on your Exact Online purchase invoices from the chat. Ask what is open, find out why an invoice is stuck, and see what you spent. If your administrator allows it, you can also fix, book and approve invoices.
@@ -19,33 +17,6 @@ Work on your Exact Online purchase invoices from the chat. Ask what is open, fin
 | **Bookkeeping figures** | "Why are our costs higher than last year?" |
 
 You can ask in English or Dutch. What you see depends on your role in Glimps. Bookkeeping figures need the Glimps Excel feed and an administrator who allows them.
-
-## What it looks like
-
-Glimps shows the answer on a screen in the chat, in assistants that support it.
-
-**Which invoices are ready to book?**
-
-![A list of invoices that are ready to book, three of them selected, with a button to book them](.github/images/ready-to-book.png)
-
-**How much did we spend per supplier this year?**
-
-![Total spend with a bar for each supplier](.github/images/spend.png)
-
-<details>
-<summary>More screens</summary>
-
-**What is blocking my invoices this week?**
-
-![A list of open invoices with the reason why each one is stopped](.github/images/open-work.png)
-
-**Which invoices wait for my approval?**
-
-![A list of invoices that wait for approval](.github/images/approvals.png)
-
-</details>
-
-<sub>The companies and amounts in these pictures are invented.</sub>
 
 ## Connect
 
