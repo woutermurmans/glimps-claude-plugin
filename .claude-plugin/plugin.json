@@ -17,7 +17,7 @@
     "approvals"
   ],
   "displayName": "Glimps",
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.useglimps.com/ai/mcp",
   "supportUrl": "https://docs.useglimps.com",
   "privacyPolicyUrl": "https://useglimps.com/en/privacy",
