@@ -26,22 +26,22 @@ Glimps shows the answer on a screen in the chat, in assistants that support it.
 
 **Which invoices are ready to book?**
 
-<img src=".github/images/ready-to-book.png" alt="A list of invoices that are ready to book, three of them selected, with a button to book them" width="720">
+![A list of invoices that are ready to book, three of them selected, with a button to book them](.github/images/ready-to-book.png)
 
 **How much did we spend per supplier this year?**
 
-<img src=".github/images/spend.png" alt="Total spend with a bar for each supplier" width="720">
+![Total spend with a bar for each supplier](.github/images/spend.png)
 
 <details>
 <summary>More screens</summary>
 
 **What is blocking my invoices this week?**
 
-<img src=".github/images/open-work.png" alt="A list of open invoices with the reason why each one is stopped" width="720">
+![A list of open invoices with the reason why each one is stopped](.github/images/open-work.png)
 
 **Which invoices wait for my approval?**
 
-<img src=".github/images/approvals.png" alt="A list of invoices that wait for approval" width="720">
+![A list of invoices that wait for approval](.github/images/approvals.png)
 
 </details>
 
@@ -51,14 +51,15 @@ Glimps shows the answer on a screen in the chat, in assistants that support it.
 
 You need a Glimps account.
 
-1. In Claude, open **Settings > Connectors** and click **Add custom connector**.
-2. Paste this link and click **Add**:
+1. Install the plugin in Claude.
+2. Connect Glimps when Claude asks for it, and sign in with your Glimps account.
+3. Choose what the assistant may read and do.
 
-   ```
-   https://useglimps.com/mcp
-   ```
+To use Glimps without the skills of this plugin, open **Settings > Connectors** in Claude, click **Add custom connector** and paste this link:
 
-3. Sign in with Glimps and choose what the assistant may read and do.
+```
+https://useglimps.com/mcp
+```
 
 For ChatGPT and other assistants, follow [the documentation](https://docs.useglimps.com/ai/mcp).
 
